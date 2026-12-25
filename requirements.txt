@@ -1,0 +1,7 @@
+langgraph
+langchain-core
+langchain-openai
+chromadb
+pymupdf
+sentence-transformers
+python-dotenv
